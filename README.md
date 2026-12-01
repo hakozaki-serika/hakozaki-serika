@@ -1,3 +1,4 @@
+<!-- ソースまで読んでくれたあなたへ：見つけてくれてありがとうございます♪ これが本当の隠し小ネタです！ -->
 # 🎀 Hi, I'm Serika Hakozaki!
 
 コードを書いたり、イラストを作ったり、かわいいものを集めたりしています♪
@@ -18,14 +19,22 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🎀 マニアックな小ネタ
+## 🎀 GitHubの小ネタ置き場
 
-- コミットメッセージは日本語で書く派です
-- 画像生成は、シードを固定してモデル比べをするのが好きです
-- プロンプトはタグをカンマ区切りできれいに整えたくなります
-- ランドセルはピンクの革派です。大切にもらったものなので、ずっと大事にしています♪
-- 作業のお供は甘い飲み物です
-- エディタのテーマはダーク派です
+- このREADME自体、ユーザー名と同名の特別なリポジトリで表示される隠し機能なんです
+- プロフィールの実績（Achievements）集めをしています。QuickdrawとYOLOとPair Extraordinaireをねらいました♪
+- 下のヘビは、わたしの貢献グラフを食べて育つ仕掛けです
+
+![snake](https://raw.githubusercontent.com/hakozaki-serika/hakozaki-serika/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+![snake](https://raw.githubusercontent.com/hakozaki-serika/hakozaki-serika/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+
+<details>
+<summary>🐍 ひみつの折りたたみ（開いてみてください）</summary>
+
+ここまで開いたあなたは、かなりの小ネタ好きですね♪
+このREADMEのソースには、もう一つだけ秘密のコメントが隠れていますよ……！
+
+</details>
 
 ## 📈 Stats
 
